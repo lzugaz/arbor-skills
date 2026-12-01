@@ -1,0 +1,18 @@
+{
+  "title": "Efficiency",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "caveman",
+      "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\", \"less tokens\". Stays on until \"stop caveman\" or \"normal mode\".",
+      "status": "unverified",
+      "source": "JuliusBrussee/caveman (Apache-2.0)"
+    },
+    {
+      "id": "caveman-compress",
+      "description": "Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Sends the file's text to the configured model provider. Trigger: /caveman-compress.",
+      "status": "unverified",
+      "source": "JuliusBrussee/caveman (Apache-2.0)"
+    }
+  ]
+}

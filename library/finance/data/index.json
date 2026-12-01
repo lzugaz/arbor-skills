@@ -8,8 +8,13 @@
       "status": "unverified"
     },
     {
+      "id": "sec-edgar",
+      "description": "Pull and work with SEC EDGAR data correctly — company filings, XBRL financial facts, CIK lookups, 13F holdings and full-text search — with the required User-Agent, rate limits, CIK padding and XBRL quirks handled. Use when the user wants to fetch SEC filings or financial data programmatically…",
+      "status": "unverified"
+    },
+    {
       "id": "security-identifiers",
-      "description": "Validate, convert and map security identifiers (CUSIP, ISIN, SEDOL, tickers, FIGI) and write correct code or SQL for joining financial datasets on them. Use when the user has identifier columns that don't match, needs check-digit validation, CUSIP↔ISIN conversion, or is building a security master or data pipeline keyed on identifiers.",
+      "description": "Validate, convert and map security identifiers (CUSIP, ISIN, SEDOL, tickers, FIGI) and write correct code or SQL for joining financial datasets on them. Use when the user has identifier columns that don't match, needs check-digit validation, CUSIP↔ISIN conversion, or is building a security master…",
       "status": "unverified"
     }
   ]

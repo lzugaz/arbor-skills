@@ -1,4 +1,4 @@
 ---
 title: Coding
-description: Software engineering: code review, testing, and debugging.
+description: Software engineering across languages - code review, testing and TDD, debugging, security hardening, and infrastructure (Terraform, CI/CD).
 ---

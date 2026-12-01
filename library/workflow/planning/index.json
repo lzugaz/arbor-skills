@@ -1,0 +1,36 @@
+{
+  "title": "Planning",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "brainstorming",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+      "status": "unverified",
+      "source": "obra/superpowers (MIT)"
+    },
+    {
+      "id": "grill-me",
+      "description": "A relentless interview to sharpen a plan or design.",
+      "status": "unverified",
+      "source": "mattpocock/skills (MIT)"
+    },
+    {
+      "id": "spec-driven-development",
+      "description": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requirements are unclear, ambiguous, or only exist as a vague idea. Use when a single…",
+      "status": "unverified",
+      "source": "addyosmani/agent-skills (MIT)"
+    },
+    {
+      "id": "verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "status": "unverified",
+      "source": "obra/superpowers (MIT)"
+    },
+    {
+      "id": "writing-plans",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "status": "unverified",
+      "source": "obra/superpowers (MIT)"
+    }
+  ]
+}

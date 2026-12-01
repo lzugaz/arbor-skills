@@ -4,12 +4,17 @@
   "children": [
     {
       "id": "analyze-10k",
-      "description": "Analyze a company's 10-K or 10-Q (annual or quarterly SEC filing) and produce a decision-ready summary of performance, cash generation, balance sheet health, and the risks that actually changed. Use when the user shares or names a filing, asks \"what's going on with this company\", or wants an earnings or annual-report breakdown.",
+      "description": "Analyze a company's 10-K or 10-Q (annual or quarterly SEC filing) and produce a decision-ready summary of performance, cash generation, balance sheet health, and the risks that actually changed. Use when the user shares or names a filing, asks \"what's going on with this company\", or wants an…",
+      "status": "unverified"
+    },
+    {
+      "id": "earnings-call-summary",
+      "description": "Summarize an earnings call transcript or press release into what actually changed — results vs. expectations and guidance, guidance revisions, management tone shifts, and the analyst questions that got evasive answers. Use when the user shares or names an earnings call, transcript, or quarterly…",
       "status": "unverified"
     },
     {
       "id": "ratio-analysis",
-      "description": "Compute and interpret financial ratios (liquidity, leverage, profitability, efficiency, returns) from financial statements, with correct formulas, consistent periods, and plain-language interpretation. Use when the user asks for ratios, financial health checks, or comparisons of companies' fundamentals.",
+      "description": "Compute and interpret financial ratios (liquidity, leverage, profitability, efficiency, returns) from financial statements, with correct formulas, consistent periods, and plain-language interpretation. Use when the user asks for ratios, financial health checks, or comparisons of companies'…",
       "status": "unverified"
     }
   ]

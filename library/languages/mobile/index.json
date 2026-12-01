@@ -1,0 +1,24 @@
+{
+  "title": "Mobile",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "flutter-expert",
+      "description": "Use when building cross-platform applications with Flutter 3+ and Dart. Invoke for widget development, Riverpod/Bloc state management, GoRouter navigation, platform-specific implementations, performance optimization.",
+      "status": "unverified",
+      "source": "jeffallan/claude-skills (MIT)"
+    },
+    {
+      "id": "react-native-expert",
+      "description": "Builds, optimizes, and debugs cross-platform mobile applications with React Native and Expo. Implements navigation hierarchies (tabs, stacks, drawers), configures native modules, optimizes FlatList rendering with memo and useCallback, and handles platform-specific code for iOS and Android. Use when…",
+      "status": "unverified",
+      "source": "jeffallan/claude-skills (MIT)"
+    },
+    {
+      "id": "swift-expert",
+      "description": "Builds iOS/macOS/watchOS/tvOS applications, implements SwiftUI views and state management, designs protocol-oriented architectures, handles async/await concurrency, implements actors for thread safety, and debugs Swift-specific issues. Use when building iOS/macOS applications with Swift 5.9+…",
+      "status": "unverified",
+      "source": "jeffallan/claude-skills (MIT)"
+    }
+  ]
+}

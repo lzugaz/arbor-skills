@@ -1,0 +1,24 @@
+{
+  "title": "TypeScript & JavaScript",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "javascript-pro",
+      "description": "Writes, debugs, and refactors JavaScript code using modern ES2023+ features, async/await patterns, ESM module systems, and Node.js APIs. Use when building vanilla JavaScript applications, implementing Promise-based async flows, optimising browser or Node.js performance, working with Web Workers or…",
+      "status": "unverified",
+      "source": "jeffallan/claude-skills (MIT)"
+    },
+    {
+      "id": "typescript-advanced-types",
+      "description": "Master TypeScript's advanced type system including generics, conditional types, mapped types, template literals, and utility types for building type-safe applications. Use when implementing complex type logic, creating reusable type utilities, or ensuring compile-time type safety in TypeScript…",
+      "status": "unverified",
+      "source": "wshobson/agents (MIT)"
+    },
+    {
+      "id": "typescript-pro",
+      "description": "Implements advanced TypeScript type systems, creates custom type guards, utility types, and branded types, and configures tRPC for end-to-end type safety. Use when building TypeScript applications requiring advanced generics, conditional or mapped types, discriminated unions, monorepo setup, or…",
+      "status": "unverified",
+      "source": "jeffallan/claude-skills (MIT)"
+    }
+  ]
+}

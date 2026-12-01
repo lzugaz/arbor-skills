@@ -1,0 +1,50 @@
+{
+  "title": "Languages",
+  "children_kind": "subcategories",
+  "children": [
+    {
+      "id": "dotnet",
+      "description": "C# and ASP.NET Core / .NET."
+    },
+    {
+      "id": "go",
+      "description": "Idiomatic Go and concurrency patterns."
+    },
+    {
+      "id": "jvm",
+      "description": "Java, Kotlin, and Spring Boot."
+    },
+    {
+      "id": "mobile",
+      "description": "Swift/iOS, Flutter, and React Native."
+    },
+    {
+      "id": "php",
+      "description": "Modern PHP and Laravel."
+    },
+    {
+      "id": "python",
+      "description": "Idiomatic modern Python, typing, packaging, and pytest testing."
+    },
+    {
+      "id": "react",
+      "description": "React, Next.js, and React performance best practices."
+    },
+    {
+      "id": "rust",
+      "description": "Idiomatic Rust, ownership, and async."
+    },
+    {
+      "id": "sql",
+      "description": "SQL queries, PostgreSQL, and query optimization."
+    },
+    {
+      "id": "systems",
+      "description": "Modern C++ and systems programming."
+    },
+    {
+      "id": "typescript-js",
+      "description": "TypeScript types, modern JavaScript, Node.js."
+    }
+  ]
+}

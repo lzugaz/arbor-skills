@@ -11,6 +11,7 @@ Checks:
   - every index.json is up to date
 Exits non-zero with a list of problems if anything fails.
 """
+import json
 import re
 import subprocess
 import sys
@@ -30,6 +31,8 @@ def main() -> None:
         parts = rel.parts
         if any(x in ("evals", "scripts", "references", "assets") for x in parts):
             continue
+        if any((LIB.joinpath(*parts[:i]) / "SKILL.md").exists() for i in range(1, len(parts))):
+            continue  # inside a skill folder (its own resources)
         if not NAME.match(d.name):
             problems.append(f"{rel}: bad folder name")
         if (d / "SKILL.md").exists():
@@ -42,6 +45,15 @@ def main() -> None:
             desc = fm.get("description", "")
             if not desc:
                 problems.append(f"{rel}: missing description")
+            if (d / "UPSTREAM.json").exists():
+                # Third-party skill: copied unchanged, so only check provenance and license.
+                up = json.loads((d / "UPSTREAM.json").read_text())
+                for key in ("repo", "path", "commit", "license", "url"):
+                    if not up.get(key):
+                        problems.append(f"{rel}: UPSTREAM.json missing {key}")
+                if not any(p.name.lower().startswith("licen") for p in d.iterdir()):
+                    problems.append(f"{rel}: third-party skill without a license file")
+                continue
             if len(desc) > 1024:
                 problems.append(f"{rel}: description over 1024 chars")
             if len((d / "SKILL.md").read_text().splitlines()) > 500:

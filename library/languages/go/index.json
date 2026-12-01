@@ -1,0 +1,18 @@
+{
+  "title": "Go",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "go-concurrency-patterns",
+      "description": "Master Go concurrency with goroutines, channels, sync primitives, and context. Use when building concurrent Go applications, implementing worker pools, or debugging race conditions.",
+      "status": "unverified",
+      "source": "wshobson/agents (MIT)"
+    },
+    {
+      "id": "golang-pro",
+      "description": "Implements concurrent Go patterns using goroutines and channels, designs and builds microservices with gRPC or REST, optimizes Go application performance with pprof, and enforces idiomatic Go with generics, interfaces, and robust error handling. Use when building Go applications requiring…",
+      "status": "unverified",
+      "source": "jeffallan/claude-skills (MIT)"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "SQL & databases",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "postgres-pro",
+      "description": "Use when optimizing PostgreSQL queries, configuring replication, or implementing advanced database features. Invoke for EXPLAIN analysis, JSONB operations, extension usage, VACUUM tuning, performance monitoring.",
+      "status": "unverified",
+      "source": "jeffallan/claude-skills (MIT)"
+    },
+    {
+      "id": "sql-optimization-patterns",
+      "description": "Master SQL query optimization, indexing strategies, and EXPLAIN analysis to dramatically improve database performance and eliminate slow queries. Use when debugging slow queries, designing database schemas, or optimizing application performance.",
+      "status": "unverified",
+      "source": "wshobson/agents (MIT)"
+    },
+    {
+      "id": "sql-pro",
+      "description": "Optimizes SQL queries, designs database schemas, and troubleshoots performance issues. Use when a user asks why their query is slow, needs help writing complex joins or aggregations, mentions database performance issues, or wants to design or migrate a schema. Invoke for complex queries, window…",
+      "status": "unverified",
+      "source": "jeffallan/claude-skills (MIT)"
+    }
+  ]
+}

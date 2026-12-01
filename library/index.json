@@ -3,16 +3,28 @@
   "children_kind": "categories",
   "children": [
     {
+      "id": "agents",
+      "description": "Building with AI: MCP servers, the Claude API, RAG, LLM evaluation, prompting, and multi-agent workflows."
+    },
+    {
       "id": "coding",
-      "description": "Software engineering: code review, testing, and debugging."
+      "description": "Software engineering across languages - code review, testing and TDD, debugging, security hardening, and infrastructure (Terraform, CI/CD)."
     },
     {
       "id": "design",
-      "description": "Interface and visual design: critiques, accessibility, color, and UX writing."
+      "description": "Interface and visual design - frontend design, UI critiques, accessibility, color, and UX writing."
     },
     {
       "id": "finance",
       "description": "Financial statements, valuation, and financial data work."
+    },
+    {
+      "id": "languages",
+      "description": "Language- and framework-specific expertise: Python, TypeScript/JavaScript, Go, Rust, Java/Kotlin, C/C++, C#/.NET, PHP, Swift and mobile, SQL, React/Next.js."
+    },
+    {
+      "id": "workflow",
+      "description": "How the agent works: token-saving output modes, planning, brainstorming, and verifying work before calling it done."
     }
   ]
 }

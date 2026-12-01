@@ -1,4 +1,4 @@
 ---
 title: Design
-description: Interface and visual design: critiques, accessibility, color, and UX writing.
+description: Interface and visual design - frontend design, UI critiques, accessibility, color, and UX writing.
 ---

@@ -3,9 +3,21 @@
   "children_kind": "skills",
   "children": [
     {
+      "id": "diagnosing-bugs",
+      "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+      "status": "unverified",
+      "source": "mattpocock/skills (MIT)"
+    },
+    {
       "id": "systematic-debug",
-      "description": "Find the root cause of a bug, crash, flaky test or wrong output by reproducing it, forming and testing hypotheses, and narrowing down — instead of guessing at fixes. Use when the user reports an error, a stack trace, unexpected behavior, \"it works locally but not in prod\", or a test that fails intermittently.",
+      "description": "Find the root cause of a bug, crash, flaky test or wrong output by reproducing it, forming and testing hypotheses, and narrowing down — instead of guessing at fixes. Use when the user reports an error, a stack trace, unexpected behavior, \"it works locally but not in prod\", or a test that fails…",
       "status": "unverified"
+    },
+    {
+      "id": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "status": "unverified",
+      "source": "obra/superpowers (MIT)"
     }
   ]
 }

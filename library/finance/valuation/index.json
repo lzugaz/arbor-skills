@@ -11,6 +11,11 @@
       "id": "dcf-model",
       "description": "Build or review a discounted cash flow (DCF) valuation — free cash flow forecast, WACC, terminal value, equity bridge and sensitivity table — with every assumption explicit. Use when the user wants an intrinsic value, a price target sanity check, or asks to check someone else's DCF.",
       "status": "unverified"
+    },
+    {
+      "id": "lbo-model",
+      "description": "Build or sanity-check a leveraged buyout (LBO) model — sources and uses, debt schedule, cash sweep, exit, and IRR/MOIC with returns attribution — keeping the math consistent and assumptions explicit. Use when the user mentions an LBO, private equity returns, a buyout case, paper LBO, or IRR from a…",
+      "status": "unverified"
     }
   ]
 }

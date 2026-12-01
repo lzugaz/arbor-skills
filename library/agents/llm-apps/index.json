@@ -1,0 +1,24 @@
+{
+  "title": "LLM applications",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "llm-evaluation",
+      "description": "Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and benchmarking. Use when testing LLM performance, measuring AI application quality, or establishing evaluation frameworks.",
+      "status": "unverified",
+      "source": "wshobson/agents (MIT)"
+    },
+    {
+      "id": "prompt-engineering-patterns",
+      "description": "This skill should be used when the user asks to \"optimize a prompt\", \"improve prompt performance\", \"design a prompt template\", \"write better prompts\", \"debug prompt issues\", \"use chain-of-thought\", \"structured prompting\", \"few-shot prompting\", or wants to apply advanced prompt engineering patterns…",
+      "status": "unverified",
+      "source": "wshobson/agents (MIT)"
+    },
+    {
+      "id": "rag-implementation",
+      "description": "Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. Use when implementing knowledge-grounded AI, building document Q&A systems, or integrating LLMs with external knowledge bases.",
+      "status": "unverified",
+      "source": "wshobson/agents (MIT)"
+    }
+  ]
+}

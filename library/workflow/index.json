@@ -1,0 +1,14 @@
+{
+  "title": "Workflow",
+  "children_kind": "subcategories",
+  "children": [
+    {
+      "id": "efficiency",
+      "description": "Cut token use and cost: terse caveman-style replies, compressing memory files like CLAUDE.md."
+    },
+    {
+      "id": "planning",
+      "description": "Brainstorming, specs, implementation plans, stress-testing ideas, and verifying work before claiming it's finished."
+    }
+  ]
+}

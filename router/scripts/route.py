@@ -85,7 +85,8 @@ def cmd_ls(path: str = "") -> None:
     print(f"# {index.get('title', 'Arbor')} — {kind}")
     for c in index["children"]:
         tag = f" [{c['status']}]" if c.get("status") else ""
-        print(f"- {c['id']}{tag}: {c['description']}")
+        src = f" (from {c['source']})" if c.get("source") else ""
+        print(f"- {c['id']}{tag}{src}: {c['description']}")
 
 
 def cmd_get(path: str) -> None:

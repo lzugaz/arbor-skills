@@ -3,6 +3,18 @@
   "children_kind": "skills",
   "children": [
     {
+      "id": "property-based-testing",
+      "description": "Writes, reviews, and debugs property-based tests — Hypothesis, fast-check, proptest, jqwik, rapid, and Echidna or Medusa for Solidity invariants. Use whenever tests should cover a whole input domain instead of a hand-picked list of examples: encode/decode and serialize/deserialize pairs, parsers…",
+      "status": "unverified",
+      "source": "trailofbits/skills (CC-BY-SA-4.0)"
+    },
+    {
+      "id": "test-driven-development",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "status": "unverified",
+      "source": "obra/superpowers (MIT)"
+    },
+    {
       "id": "test-writer",
       "description": "Write meaningful automated tests for existing code — unit and integration tests that cover behavior, edge cases and failure paths in the project's own framework and style — and run them. Use when the user asks for tests, better coverage, regression tests for a bug, or \"how do I test this\".",
       "status": "unverified"

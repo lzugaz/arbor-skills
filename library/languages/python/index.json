@@ -1,0 +1,24 @@
+{
+  "title": "Python",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "modern-python",
+      "description": "Configures Python projects with modern tooling (uv, ruff, ty). Use when creating projects, writing standalone scripts, or migrating from pip/Poetry/mypy/black.",
+      "status": "unverified",
+      "source": "trailofbits/skills (CC-BY-SA-4.0)"
+    },
+    {
+      "id": "python-pro",
+      "description": "Use when building Python 3.11+ applications requiring type safety, async programming, or robust error handling. Generates type-annotated Python code, configures mypy in strict mode, writes pytest test suites with fixtures and mocking, and validates code with black and ruff. Invoke for type hints…",
+      "status": "unverified",
+      "source": "jeffallan/claude-skills (MIT)"
+    },
+    {
+      "id": "python-testing-patterns",
+      "description": "Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices.",
+      "status": "unverified",
+      "source": "wshobson/agents (MIT)"
+    }
+  ]
+}

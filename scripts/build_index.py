@@ -18,22 +18,43 @@ ROOT = Path(__file__).resolve().parent.parent
 LIB = ROOT / "library"
 
 
+MAX_INDEX_DESC = 300  # keep each index line short; the full description is in SKILL.md
+
+
 def front_matter(path: Path) -> dict:
     text = path.read_text()
-    if not text.startswith("---\n"):
+    if not text.startswith("---"):
         raise ValueError(f"{path}: missing front matter")
-    block = text[4:text.index("\n---", 4)]
-    data = {}
-    for line in block.splitlines():
-        if ":" in line:
-            k, v = line.split(":", 1)
-            data[k.strip()] = v.strip()
-    return data
+    block = text[text.index("\n") + 1:text.index("\n---", 3)]
+    data = None
+    try:
+        import yaml
+        data = yaml.safe_load(block)
+    except Exception:  # no PyYAML, or a plain "key: value" line with a colon in the value
+        data = None
+    if not isinstance(data, dict):
+        data = {}
+        for line in block.splitlines():
+            if ":" in line and not line.startswith((" ", "\t")):
+                k, v = line.split(":", 1)
+                data[k.strip()] = v.strip().strip('"\'')
+    return {k: (" ".join(str(v).split()) if isinstance(v, str) else v) for k, v in data.items()}
+
+
+def short(desc: str) -> str:
+    if len(desc) <= MAX_INDEX_DESC:
+        return desc
+    cut = desc[:MAX_INDEX_DESC].rsplit(" ", 1)[0]
+    return cut.rstrip(",;:") + "…"
 
 
 def skill_entry(d: Path) -> dict:
     fm = front_matter(d / "SKILL.md")
-    entry = {"id": d.name, "description": fm.get("description", ""), "status": "unverified"}
+    entry = {"id": d.name, "description": short(fm.get("description", "")), "status": "unverified"}
+    up = d / "UPSTREAM.json"
+    if up.exists():
+        u = json.loads(up.read_text())
+        entry["source"] = f"{u['repo']} ({u['license']})"
     ver = d / "verification.json"
     if ver.exists():
         v = json.loads(ver.read_text())

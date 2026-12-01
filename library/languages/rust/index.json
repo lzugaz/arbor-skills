@@ -1,0 +1,18 @@
+{
+  "title": "Rust",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "rust-async-patterns",
+      "description": "Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building async Rust applications, implementing concurrent systems, or debugging async code.",
+      "status": "unverified",
+      "source": "wshobson/agents (MIT)"
+    },
+    {
+      "id": "rust-engineer",
+      "description": "Writes, reviews, and debugs idiomatic Rust code with memory safety and zero-cost abstractions. Implements ownership patterns, manages lifetimes, designs trait hierarchies, builds async applications with tokio, and structures error handling with Result/Option. Use when building Rust applications…",
+      "status": "unverified",
+      "source": "jeffallan/claude-skills (MIT)"
+    }
+  ]
+}

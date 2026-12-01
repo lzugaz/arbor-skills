@@ -7,8 +7,16 @@
       "description": "Finding the root cause of bugs and failures."
     },
     {
+      "id": "infrastructure",
+      "description": "Terraform, CI/CD pipelines, and deployment automation."
+    },
+    {
       "id": "review",
       "description": "Reviewing pull requests and diffs for bugs, risk and clarity."
+    },
+    {
+      "id": "security",
+      "description": "Hardening code, security-focused review of changes, and dependency/supply-chain risk."
     },
     {
       "id": "testing",

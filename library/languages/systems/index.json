@@ -1,0 +1,18 @@
+{
+  "title": "C & C++",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "cpp-pro",
+      "description": "Writes, optimizes, and debugs C++ applications using modern C++20/23 features, template metaprogramming, and high-performance systems techniques. Use when building or refactoring C++ code requiring concepts, ranges, coroutines, SIMD optimization, or careful memory management — or when addressing…",
+      "status": "unverified",
+      "source": "jeffallan/claude-skills (MIT)"
+    },
+    {
+      "id": "modern-cpp",
+      "description": "Guides C++ code toward modern idioms (C++20/23/26). Use when writing new C++ code, modernizing legacy patterns, or working on security-critical C++. Replaces raw pointers with smart pointers, SFINAE with concepts, printf with std::print, error codes with std::expected.",
+      "status": "unverified",
+      "source": "trailofbits/skills (CC-BY-SA-4.0)"
+    }
+  ]
+}

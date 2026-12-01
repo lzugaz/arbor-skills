@@ -1,0 +1,24 @@
+{
+  "title": "Security",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "differential-review",
+      "description": "Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame for context, calculates blast radius by counting callers, checks test coverage of modified code, and generates a markdown report. Use when reviewing a PR, commit, or diff for…",
+      "status": "unverified",
+      "source": "trailofbits/skills (CC-BY-SA-4.0)"
+    },
+    {
+      "id": "security-and-hardening",
+      "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data…",
+      "status": "unverified",
+      "source": "addyosmani/agent-skills (MIT)"
+    },
+    {
+      "id": "supply-chain-risk-auditor",
+      "description": "Audits a project's dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned or archived upstreams, npm publisher concentration, and install-time script execution. Use when asked to audit dependencies, assess supply-chain or…",
+      "status": "unverified",
+      "source": "trailofbits/skills (CC-BY-SA-4.0)"
+    }
+  ]
+}

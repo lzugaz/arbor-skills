@@ -1,6 +1,6 @@
 ---
 name: arbor-router
-description: Finds and loads a tested expert skill for the task from the Arbor skill library, which covers finance (financial statements, 10-K analysis, ratios, DCF and comps valuation, security identifiers like CUSIP/ISIN, reconciliation), design (UI critique, accessibility audits, color palettes, UX microcopy) and coding (pull request review, writing tests, systematic debugging). Use it whenever the user's request falls in one of those areas and goes beyond a quick one-line answer, even if they never mention skills or the library.
+description: Finds and loads a proven expert skill from the Arbor library for the task. Covers coding (code review, TDD, debugging, security, Terraform, CI/CD), languages (Python, TypeScript/JavaScript, Go, Rust, Java/Kotlin, C/C++, C#/.NET, PHP, Swift, Flutter, SQL, React/Next.js), agents and LLM apps (MCP servers, Claude API, RAG, evals, prompting, multi-agent workflows), workflow (planning, brainstorming, verification, caveman token-saving mode), design (frontend, UI critique, accessibility, color, UX copy) and finance (10-K and earnings analysis, ratios, DCF, comps, LBO, SEC EDGAR, security identifiers, reconciliation). Use it whenever the request falls in one of these areas and goes beyond a quick one-line answer, even if the user never mentions skills.
 ---
 
 # Arbor router
@@ -24,8 +24,14 @@ python3 scripts/route.py file <skill-path> <relative-file>      # a skill's bund
 3. **Pick a skill.** Run `ls <category>/<subcategory>`. Each skill shows a status:
    - `verified`: tested against plain Claude and won. Prefer these.
    - `unverified`: not tested yet. Fine to use, but mention it isn't verified if the user asks how reliable it is.
+
+   Skills marked with a source (e.g. `obra/superpowers (MIT)`) are proven community skills, copied unchanged with their license.
 4. **Load and follow it.** Run `get <path>` and follow those instructions as if they were your own for the rest of the task. When a skill refers to a bundled file (for example `scripts/check_id.py`), fetch it with `file <skill-path> <file>`; if it is a script, save it to a temporary file and run it there.
 5. **Tell the user once, briefly,** which skill you used, e.g. "Using Arbor → finance/valuation/dcf-model." That's what makes routing visible and lets them correct a wrong pick.
+
+## Modes
+
+If the user asks to save tokens, be brief, or "talk like caveman", load `workflow/efficiency/caveman` and keep following it for the rest of the session, alongside any task skill.
 
 ## When nothing fits
 

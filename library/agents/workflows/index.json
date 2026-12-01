@@ -1,0 +1,36 @@
+{
+  "title": "Agent workflows",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "context-engineering",
+      "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.",
+      "status": "unverified",
+      "source": "addyosmani/agent-skills (MIT)"
+    },
+    {
+      "id": "dispatching-parallel-agents",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+      "status": "unverified",
+      "source": "obra/superpowers (MIT)"
+    },
+    {
+      "id": "handoff",
+      "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+      "status": "unverified",
+      "source": "mattpocock/skills (MIT)"
+    },
+    {
+      "id": "subagent-driven-development",
+      "description": "Use when executing implementation plans with independent tasks in the current session",
+      "status": "unverified",
+      "source": "obra/superpowers (MIT)"
+    },
+    {
+      "id": "writing-for-agents",
+      "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+      "status": "unverified",
+      "source": "mattpocock/skills (MIT)"
+    }
+  ]
+}

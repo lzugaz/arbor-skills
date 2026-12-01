@@ -3,9 +3,21 @@
   "children_kind": "skills",
   "children": [
     {
+      "id": "code-review-and-quality",
+      "description": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters the main branch. Use when asked to review a diff or a pull request, even when…",
+      "status": "unverified",
+      "source": "addyosmani/agent-skills (MIT)"
+    },
+    {
       "id": "pr-review",
-      "description": "Review a pull request, diff or code change like a careful senior engineer — correctness bugs, edge cases, security, concurrency, error handling, tests and maintainability — with findings ranked by severity and concrete fixes. Use when the user asks to review code, a PR, a diff, a commit, or \"is this change safe to merge\".",
+      "description": "Review a pull request, diff or code change like a careful senior engineer — correctness bugs, edge cases, security, concurrency, error handling, tests and maintainability — with findings ranked by severity and concrete fixes. Use when the user asks to review code, a PR, a diff, a commit, or \"is…",
       "status": "unverified"
+    },
+    {
+      "id": "receiving-code-review",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "status": "unverified",
+      "source": "obra/superpowers (MIT)"
     }
   ]
 }

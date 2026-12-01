@@ -3,6 +3,10 @@
   "children_kind": "subcategories",
   "children": [
     {
+      "id": "frontend",
+      "description": "Building distinctive, production-quality web interfaces."
+    },
+    {
       "id": "ui-review",
       "description": "Critiquing screens and auditing accessibility."
     },

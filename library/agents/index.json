@@ -1,0 +1,18 @@
+{
+  "title": "Agents & LLM apps",
+  "children_kind": "subcategories",
+  "children": [
+    {
+      "id": "building",
+      "description": "MCP servers and apps built on the Claude API."
+    },
+    {
+      "id": "llm-apps",
+      "description": "RAG, LLM evaluation, and prompt engineering for production apps."
+    },
+    {
+      "id": "workflows",
+      "description": "Running multiple agents, subagents, context engineering, handoffs, and writing instructions for agents."
+    }
+  ]
+}

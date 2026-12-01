@@ -1,0 +1,18 @@
+{
+  "title": "Frontend design",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "status": "unverified",
+      "source": "anthropics/skills (Apache-2.0)"
+    },
+    {
+      "id": "frontend-ui-engineering",
+      "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and feel production-quality rather than…",
+      "status": "unverified",
+      "source": "addyosmani/agent-skills (MIT)"
+    }
+  ]
+}

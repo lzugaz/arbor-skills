@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: balances-sources-and-uses
+expected_outcome: |
+  Builds sources and uses ($1,000M EV, $500M debt, $500M equity), a debt paydown schedule with interest on beginning balances, exit at 10x year-5 EBITDA (~$161M), and computes MOIC and IRR with attribution.

@@ -17,21 +17,17 @@ Claude: Using Arbor → finance/valuation/dcf-model
 ## How it works
 
 ```
-arbor-router (installed skill)
+arbor-router (the one skill you install)
 └── library/
-    ├── finance/
-    │   ├── statements/   analyze-10k, ratio-analysis
-    │   ├── valuation/    dcf-model, comps
-    │   └── data/         security-identifiers, reconciliation
-    ├── design/
-    │   ├── ui-review/    ui-critique, accessibility-audit
-    │   ├── visual/       color-palette
-    │   └── writing/      ux-microcopy
-    └── coding/
-        ├── review/       pr-review
-        ├── testing/      test-writer
-        └── debugging/    systematic-debug
+    ├── coding/       review · testing · debugging · security · infrastructure
+    ├── languages/    python · typescript-js · go · rust · jvm · systems · dotnet · php · mobile · sql · react
+    ├── agents/       building (MCP, Claude API) · llm-apps (RAG, evals, prompting) · workflows (subagents, handoffs)
+    ├── workflow/     efficiency (caveman) · planning (brainstorm, plans, verification)
+    ├── design/       frontend · ui-review · visual · writing
+    └── finance/      statements · valuation · data
 ```
+
+78 skills: 16 written for Arbor (mostly finance) and 62 proven community skills, including caveman, obra/superpowers, Anthropic's official skills, Matt Pocock's and Addy Osmani's skills, Trail of Bits, HashiCorp, Vercel, Jeff Allan's and Seth Hobson's language skills. See [Credits](#credits).
 
 The router runs `scripts/route.py` to walk the tree:
 
@@ -91,6 +87,23 @@ Run evals with Claude Code: `claude plugin eval . --allow-tools Write,Edit,Bash`
 
 Finance skills produce analysis, not investment advice.
 
+## Credits
+
+Arbor stands on skills written by others. Each is copied unchanged, with its license and a pinned source commit, and listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md):
+
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) (Apache-2.0)
+- [obra/superpowers](https://github.com/obra/superpowers) by Jesse Vincent (MIT)
+- [anthropics/skills](https://github.com/anthropics/skills) (Apache-2.0)
+- [mattpocock/skills](https://github.com/mattpocock/skills) (MIT)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (MIT)
+- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) (MIT)
+- [trailofbits/skills](https://github.com/trailofbits/skills) (CC BY-SA 4.0)
+- [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) (MPL-2.0)
+- [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) (MIT)
+- [wshobson/agents](https://github.com/wshobson/agents) (MIT)
+
+Not included: [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) has no license, so it can't be redistributed. Install it directly from its repo.
+
 ## License
 
-MIT
+Arbor's own code and skills: MIT. Third-party skills keep their original licenses (see above).

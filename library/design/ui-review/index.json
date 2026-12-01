@@ -4,13 +4,25 @@
   "children": [
     {
       "id": "accessibility-audit",
-      "description": "Audit a web page, component or UI code for accessibility against WCAG 2.2 AA — contrast, keyboard access, focus, semantics, labels, alt text, motion — and produce prioritized issues with code fixes. Use when the user asks about accessibility, a11y, WCAG, screen readers, contrast, or compliance of a UI.",
+      "description": "Audit a web page, component or UI code for accessibility against WCAG 2.2 AA — contrast, keyboard access, focus, semantics, labels, alt text, motion — and produce prioritized issues with code fixes. Use when the user asks about accessibility, a11y, WCAG, screen readers, contrast, or compliance of a…",
       "status": "unverified"
     },
     {
+      "id": "accessibility-engineering",
+      "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping.",
+      "status": "unverified",
+      "source": "addyosmani/agent-skills (MIT)"
+    },
+    {
       "id": "ui-critique",
-      "description": "Give a structured, prioritized critique of a screen, page, mockup or component — hierarchy, layout, clarity, consistency and usability — with specific fixes rather than taste-based opinions. Use when the user shares a screenshot, design, URL or UI code and asks for feedback, a review, or \"how can I make this better\".",
+      "description": "Give a structured, prioritized critique of a screen, page, mockup or component — hierarchy, layout, clarity, consistency and usability — with specific fixes rather than taste-based opinions. Use when the user shares a screenshot, design, URL or UI code and asks for feedback, a review, or \"how can I…",
       "status": "unverified"
+    },
+    {
+      "id": "web-design-guidelines",
+      "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+      "status": "unverified",
+      "source": "vercel-labs/agent-skills (MIT)"
     }
   ]
 }
