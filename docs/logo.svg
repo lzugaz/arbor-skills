@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Arbor">
   <title>Arbor</title>
-  <rect width="64" height="64" rx="14" fill="#16416B"/>
+  <rect width="64" height="64" rx="14" fill="#0E2C4D"/>
   <g fill="none" stroke="#F1F6F9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <path d="M32 55 V36"/>
     <path d="M32 41 C32 32 19 33 17 23"/>
@@ -16,5 +16,5 @@
     <circle cx="10" cy="25" r="2.6"/>
     <circle cx="54" cy="25" r="2.6"/>
   </g>
-  <circle cx="32" cy="55" r="3.2" fill="#F2C94C"/>
+  <circle cx="32" cy="55" r="3.2" fill="#F5CB4E"/>
 </svg>
