@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arbor — a tree of expert skills for Claude</title>
+<meta name="description" content="Install one skill and Claude picks the right expert skill for each task: finance, coding, 11 languages, agents and design. {{SKILL_COUNT}} skills, free and open source.">
+<meta property="og:title" content="Arbor — a tree of expert skills for Claude">
+<meta property="og:description" content="Install one skill. For each task, Claude climbs to the right one of {{SKILL_COUNT}} expert skills, from DCF models to code review.">
+<meta property="og:image" content="https://lzugaz.github.io/arbor-skills/og-banner.png">
+<meta property="og:url" content="https://lzugaz.github.io/arbor-skills/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  @font-face { font-family: "IM Fell English"; src: url(fonts/im-fell-english-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "IM Fell English"; src: url(fonts/im-fell-english-latin-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Public Sans"; src: url(fonts/public-sans-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Public Sans"; src: url(fonts/public-sans-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+  @font-face { font-family: "Public Sans"; src: url(fonts/public-sans-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+  @font-face { font-family: "IBM Plex Mono"; src: url(fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+  :root {
+    --ink: #16416B;
+    --ink-deep: #0F2E4F;
+    --paper: #F1F6F9;
+    --fade: #A9C4D9;
+    --line: rgba(241, 246, 249, 0.32);
+    --sun: #F2C94C;
+    --serif: "IM Fell English", Georgia, serif;
+    --sans: "Public Sans", system-ui, sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { background-color: var(--ink-deep); }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--paper);
+    font: 400 18px/1.6 var(--sans);
+    background-color: var(--ink);
+    background-image:
+      radial-gradient(ellipse at 70% 10%, rgba(255,255,255,0.07), transparent 55%),
+      radial-gradient(ellipse at 10% 100%, rgba(5,20,40,0.45), transparent 60%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+  a { color: var(--paper); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { color: var(--sun); }
+  :focus-visible { outline: 2px solid var(--sun); outline-offset: 3px; border-radius: 4px; }
+  .wrap { width: min(1180px, 100% - 48px); margin-inline: auto; }
+
+  /* Header */
+  header.site { display: flex; align-items: center; justify-content: space-between; padding: 28px 0; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .brand img { width: 40px; height: 40px; border-radius: 10px; box-shadow: 0 0 0 1px var(--line); }
+  .brand span { font: 400 30px/1 var(--serif); letter-spacing: 0.01em; }
+  nav.site a { margin-left: 28px; font-size: 16px; text-decoration: none; color: var(--fade); }
+  nav.site a:hover { color: var(--paper); }
+
+  /* Hero */
+  .hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; align-items: center; padding: 32px 0 72px; }
+  h1 { font: 400 clamp(46px, 6.2vw, 84px)/1.02 var(--serif); margin: 0 0 24px; letter-spacing: -0.01em; }
+  .lede { font-size: 20px; color: var(--fade); max-width: 34ch; margin: 0 0 32px; }
+  .lede strong { color: var(--paper); font-weight: 500; }
+  .actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 13px 22px; border-radius: 999px; font: 600 16px/1 var(--sans); text-decoration: none; border: 1.5px solid var(--paper); cursor: pointer; }
+  .btn.primary { background: var(--paper); color: var(--ink-deep); }
+  .btn.primary:hover { background: var(--sun); border-color: var(--sun); color: var(--ink-deep); }
+  .btn.ghost { background: transparent; color: var(--paper); }
+  .btn.ghost:hover { color: var(--sun); border-color: var(--sun); }
+
+  .plate { position: relative; }
+  .plate svg { width: 100%; height: auto; display: block; overflow: visible; }
+  .plate-caption { font: italic 400 17px/1.4 var(--serif); color: var(--fade); text-align: center; margin-top: 4px; }
+  .branch { cursor: pointer; }
+  .branch path.limb { stroke: var(--paper); fill: none; stroke-linecap: round; transition: stroke 160ms ease, opacity 160ms ease; }
+  .branch .twig { stroke: var(--paper); fill: none; stroke-linecap: round; opacity: 0.8; }
+  .branch .leaf { fill: var(--paper); }
+  .branch .leaf.verified { fill: var(--sun); }
+  .branch text { fill: var(--paper); font: 400 21px var(--serif); }
+  .tree.has-active .branch:not(.active) { opacity: 0.5; }
+  .branch.active path.limb, .branch:hover path.limb { stroke: var(--sun); }
+  .branch:focus-visible { outline: none; }
+  .branch:focus-visible text { fill: var(--sun); text-decoration: underline; }
+  .trunk { stroke: var(--paper); fill: none; stroke-linecap: round; }
+  .root-dot { fill: var(--sun); }
+
+  .specimen { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 18px; min-height: 220px; }
+  .specimen h2 { font: 400 32px/1.1 var(--serif); margin: 0 0 4px; }
+  .specimen > p { margin: 0 0 16px; color: var(--fade); font-size: 16px; }
+  .specimen dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; margin: 0; font-size: 15.5px; }
+  .specimen dt { font-weight: 600; white-space: nowrap; }
+  .specimen dd { margin: 0; color: var(--fade); }
+  .specimen dd code { font: 400 14px var(--mono); color: var(--paper); }
+
+  /* Sections */
+  section.block { padding: 88px 0; border-top: 1px solid var(--line); }
+  h2.section { font: 400 clamp(34px, 4vw, 48px)/1.08 var(--serif); margin: 0 0 16px; max-width: 22ch; }
+  .section-intro { color: var(--fade); max-width: 60ch; margin: 0 0 48px; }
+
+  ol.climb { padding: 0; margin: 0; }
+  .climb { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; position: relative; }
+  .climb li { list-style: none; padding: 0 28px 0 0; position: relative; }
+  .climb li + li { padding-left: 28px; border-left: 1px solid var(--line); }
+  .climb .n { font: italic 400 44px/1 var(--serif); color: var(--sun); display: block; margin-bottom: 12px; }
+  .climb h3 { font: 600 19px/1.3 var(--sans); margin: 0 0 8px; }
+  .climb p { margin: 0 0 14px; color: var(--fade); font-size: 16.5px; }
+  .climb code { font: 400 14.5px/1.5 var(--mono); color: var(--paper); background: rgba(15,46,79,0.6); padding: 2px 8px; border-radius: 6px; display: inline-block; overflow-wrap: anywhere; }
+  .transcript { margin-top: 44px; padding: 22px 26px; border-radius: 16px; background: rgba(15,46,79,0.55); box-shadow: inset 0 0 0 1px var(--line); font: 400 15px/1.7 var(--mono); max-width: 760px; }
+  .transcript .you { color: var(--fade); }
+  .transcript .hop { color: var(--sun); }
+
+  .reasons { margin-top: 40px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+  .reasons h3 { font: 400 28px/1.15 var(--serif); margin: 0 0 10px; }
+  .reasons p { margin: 0; color: var(--fade); font-size: 16.5px; }
+
+  .install { background: var(--paper); color: var(--ink-deep); border-radius: 22px; padding: 44px; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); gap: 40px; align-items: start; }
+  .install h2.section { color: var(--ink-deep); }
+  .install .section-intro { color: #3D5D7C; margin-bottom: 0; }
+  .install a { color: var(--ink); }
+  .install a:hover { color: #9A6B00; }
+  .cmds { display: grid; gap: 14px; }
+  .cmd { position: relative; background: var(--ink-deep); color: var(--paper); border-radius: 12px; padding: 16px 92px 16px 18px; font: 400 15px/1.6 var(--mono); overflow-x: auto; white-space: pre; }
+  .cmd .label { display: block; font: 500 13px/1.4 var(--sans); color: var(--fade); margin-bottom: 6px; white-space: normal; }
+  .copy { position: absolute; top: 12px; right: 12px; border: 1px solid var(--line); background: transparent; color: var(--paper); border-radius: 999px; padding: 6px 14px; font: 600 13px var(--sans); cursor: pointer; }
+  .copy:hover { border-color: var(--sun); color: var(--sun); }
+  .copy.done { background: var(--sun); color: var(--ink-deep); border-color: var(--sun); }
+
+  .credits { columns: 2; column-gap: 48px; padding: 0; margin: 0; }
+  .credits li { list-style: none; break-inside: avoid; padding: 0 0 16px; }
+  .credits a { font-weight: 600; }
+  .credits span { display: block; color: var(--fade); font-size: 15.5px; }
+  .credits small { display: block; color: var(--fade); font-size: 13.5px; opacity: 0.85; }
+
+  footer.site { padding: 40px 0 56px; border-top: 1px solid var(--line); color: var(--fade); font-size: 15px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
+
+  /* Load: the tree draws once */
+  @media (prefers-reduced-motion: no-preference) {
+    .grow path { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); animation: draw 1.1s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: var(--delay, 0s); }
+    .grow .leaf, .grow text { opacity: 0; animation: appear .5s ease forwards; animation-delay: calc(var(--delay, 0s) + .8s); }
+  }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes appear { to { opacity: 1; } }
+
+  @media (max-width: 900px) {
+    .hero, .install { grid-template-columns: 1fr; }
+    .climb, .reasons { grid-template-columns: 1fr; gap: 32px; }
+    .climb li + li { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); padding-top: 28px; }
+    .credits { columns: 1; }
+    nav.site a:not(:last-child) { display: none; }
+    .install { padding: 28px; }
+    .branch text { font-size: 30px; }
+  }
+
+  /* Banner mode (docs/index.html#banner): used to render the social image */
+  body.banner { overflow: hidden; }
+  body.banner nav.site, body.banner .actions, body.banner .plate-caption, body.banner .specimen,
+  body.banner section.block, body.banner footer.site { display: none; }
+  body.banner header.site { padding: 48px 0 0; }
+  body.banner .hero > div:first-child { padding-top: 36px; }
+  body.banner .lede { display: none; }
+  body.banner .lede-banner { display: block; }
+  body.banner .hero { padding: 8px 0 0; gap: 24px; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  body.banner h1 { font-size: 70px; }
+  body.banner .banner-url { display: block; }
+  .lede-banner { display: none; font-size: 24px; line-height: 1.45; color: var(--fade); max-width: 26ch; margin: 0 0 28px; }
+  .lede-banner strong { color: var(--paper); font-weight: 500; }
+  .banner-url { display: none; font: 400 19px var(--mono); color: var(--fade); margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="brand" href="./"><img src="logo.svg" alt=""><span>Arbor</span></a>
+    <nav class="site" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#install">Install</a>
+      <a href="https://github.com/lzugaz/arbor-skills">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Grow Claude a tree of expert skills.</h1>
+        <p class="lede">Install one skill. For each task, Claude climbs to the right one of <strong>{{SKILL_COUNT}} expert skills</strong>, from DCF models and 10-K analysis to code review, Rust and MCP servers, and loads only that one.</p>
+        <p class="lede-banner"><strong>{{SKILL_COUNT}} expert skills</strong> for finance, coding, 11 languages, agents and design. One install.</p>
+        <p class="banner-url">github.com/lzugaz/arbor-skills</p>
+        <div class="actions">
+          <a class="btn primary" href="#install">Install Arbor</a>
+          <a class="btn ghost" href="https://github.com/lzugaz/arbor-skills">View on GitHub</a>
+        </div>
+      </div>
+      <div class="plate">
+        <svg class="tree" id="tree" viewBox="0 0 720 560" role="group" aria-label="The Arbor skill tree. Choose a branch to see its skills."></svg>
+        <p class="plate-caption">The real library. Choose a branch.</p>
+        <div class="specimen" id="specimen" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="block" id="how">
+      <h2 class="section">Three short hops, not one long list.</h2>
+      <p class="section-intro">Most skill collections put every description in front of Claude on every prompt. Arbor gives it a few lines at a time, so adding skills doesn't crowd its context.</p>
+      <ol class="climb">
+        <li><span class="n">1</span><h3>Pick a branch</h3><p>Claude reads the six categories and picks the one that matches what you're trying to get done.</p><code>route.py ls</code></li>
+        <li><span class="n">2</span><h3>Pick a twig</h3><p>Inside that category it chooses a subcategory, like valuation or debugging.</p><code>route.py ls finance</code></li>
+        <li><span class="n">3</span><h3>Load one skill</h3><p>It loads the single best skill and follows it. If nothing fits, it skips Arbor and answers normally.</p><code>route.py get finance/valuation/dcf-model</code></li>
+      </ol>
+      <div class="transcript" aria-label="Example">
+        <div class="you">You: check this DCF, the terminal value looks way too high</div>
+        <div><span class="hop">finance → valuation → dcf-model</span></div>
+        <div>Claude: Using Arbor → finance/valuation/dcf-model. Your terminal growth (4%) is above your WACC (3%), so the formula breaks…</div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2 class="section">Built to be trusted with real work.</h2>
+      <div class="reasons">
+        <div><h3>Written by people who do the work</h3><p>Finance skills come from finance engineering practice: filings, identifiers, reconciliations. Coding skills come from proven open-source authors.</p></div>
+        <div><h3>Pinned and credited</h3><p>Every community skill is copied unchanged from a fixed commit, with its license and author named. Nothing changes under you.</p></div>
+        <div><h3>Tested before it's trusted</h3><p>Each skill ships with test cases. A skill earns its yellow leaf only after it beats plain Claude on them.</p></div>
+      </div>
+    </section>
+
+    <section class="block" id="install">
+      <div class="install">
+        <div>
+          <h2 class="section">Install in a minute.</h2>
+          <p class="section-intro">For Claude Code. The library is bundled, so it works offline. Start a new session afterwards and Arbor loads on its own.</p>
+        </div>
+        <div class="cmds">
+          <div class="cmd"><span class="label">Install</span>git clone https://github.com/lzugaz/arbor-skills.git
+cd arbor-skills
+python3 install.py<button class="copy" type="button" data-copy="git clone https://github.com/lzugaz/arbor-skills.git&#10;cd arbor-skills&#10;python3 install.py">Copy</button></div>
+          <div class="cmd"><span class="label">Remove it any time</span>python3 install.py --uninstall<button class="copy" type="button" data-copy="python3 install.py --uninstall">Copy</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="credits">
+      <h2 class="section">Grown from good seed.</h2>
+      <p class="section-intro">Arbor includes skills by these authors, each under its own license. Thank you.</p>
+      <ul class="credits">{{CREDITS}}</ul>
+    </section>
+  </main>
+
+  <footer class="site">
+    <span>Arbor is free and open source. Finance skills produce analysis, not investment advice.</span>
+    <a href="https://github.com/lzugaz/arbor-skills">github.com/lzugaz/arbor-skills</a>
+  </footer>
+</div>
+
+<script>
+const DATA = {{DATA}};
+if (location.hash === "#banner") document.body.classList.add("banner");
+
+(function buildTree() {
+  const svg = document.getElementById("tree");
+  const NS = "http://www.w3.org/2000/svg";
+  const W = 720, rootX = 360, rootY = 548, forkY = 410;
+  const n = DATA.length;
+  const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent && parent.appendChild(e); return e; };
+  const bez = (p0, p1, p2, p3, t) => { const u = 1 - t; return [u*u*u*p0[0] + 3*u*u*t*p1[0] + 3*u*t*t*p2[0] + t*t*t*p3[0], u*u*u*p0[1] + 3*u*u*t*p1[1] + 3*u*t*t*p2[1] + t*t*t*p3[1]]; };
+  const tan = (p0, p1, p2, p3, t) => { const a = bez(p0,p1,p2,p3,Math.max(0,t-0.01)), b = bez(p0,p1,p2,p3,Math.min(1,t+0.01)); const dx = b[0]-a[0], dy = b[1]-a[1], l = Math.hypot(dx,dy)||1; return [dx/l, dy/l]; };
+
+  const growG = el("g", {class: "grow"}, svg);
+  const trunk = el("path", {class: "trunk", d: `M${rootX} ${rootY} L${rootX} ${forkY}`, "stroke-width": 7}, growG);
+  trunk.style.setProperty("--len", rootY - forkY);
+  el("circle", {class: "root-dot", cx: rootX, cy: rootY, r: 7}, svg);
+
+  const branches = [];
+  DATA.forEach((cat, i) => {
+    const ang = (-74 + (148 * i) / (n - 1)) * Math.PI / 180;
+    const R = 300 - Math.abs(Math.sin(ang)) * 40;
+    const end = [rootX + Math.sin(ang) * R * 1.02, forkY - Math.cos(ang) * R * 0.95];
+    const p0 = [rootX, forkY + 18], p1 = [rootX, forkY - 70], p2 = [rootX + (end[0] - rootX) * 0.55, end[1] + 70], p3 = end;
+    const g = el("g", {class: "branch", tabindex: 0, role: "button", "aria-label": `${cat.title}: ${cat.count} skills`}, growG);
+    g.style.setProperty("--delay", (0.15 + i * 0.09) + "s");
+    const limb = el("path", {class: "limb", d: `M${p0} C${p1} ${p2} ${p3}`, "stroke-width": 4.5}, g);
+    limb.style.setProperty("--len", 420);
+
+    cat.subs.forEach((sub, j) => {
+      const t = 0.42 + (0.55 * (j + 0.5)) / cat.subs.length;
+      const at = bez(p0, p1, p2, p3, t), d = tan(p0, p1, p2, p3, t);
+      const side = (j % 2 === 0 ? 1 : -1) * (end[0] < rootX ? -1 : 1);
+      const nx = -d[1] * side, ny = d[0] * side;
+      const len = 26 + (sub.skills.length * 2.2);
+      const tip = [at[0] + nx * len + d[0] * 14, at[1] + ny * len + d[1] * 14 - 6];
+      const twig = el("path", {class: "twig", d: `M${at[0].toFixed(1)} ${at[1].toFixed(1)} Q${(at[0] + nx*len*0.4 + d[0]*14).toFixed(1)} ${(at[1] + ny*len*0.4 + d[1]*14).toFixed(1)} ${tip[0].toFixed(1)} ${tip[1].toFixed(1)}`, "stroke-width": 2}, g);
+      twig.style.setProperty("--len", 90);
+      sub.skills.forEach((sk, k) => {
+        const a = (k / Math.max(1, sub.skills.length)) * Math.PI * 2;
+        const rr = 6 + (k % 2) * 4;
+        el("circle", {class: "leaf" + (sk.status === "verified" ? " verified" : ""), cx: (tip[0] + Math.cos(a) * rr).toFixed(1), cy: (tip[1] + Math.sin(a) * rr).toFixed(1), r: 2.6}, g);
+      });
+    });
+
+    const lx = end[0] + Math.sin(ang) * 22, ly = end[1] - 16 - (i % 2) * 18;
+    const label = el("text", {x: lx.toFixed(1), y: ly.toFixed(1), "text-anchor": Math.abs(ang) < 0.25 ? "middle" : (ang < 0 ? "end" : "start")}, g);
+    label.textContent = cat.title;
+
+    const pick = () => select(i);
+    g.addEventListener("click", pick);
+    g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+    branches.push(g);
+  });
+
+  const spec = document.getElementById("specimen");
+  function select(i) {
+    branches.forEach((b, k) => { b.classList.toggle("active", k === i); b.setAttribute("aria-pressed", k === i); });
+    svg.classList.add("has-active");
+    const cat = DATA[i];
+    const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+    spec.innerHTML = `<h2>${esc(cat.title)}</h2><p>${esc(cat.description)} ${cat.count} skills.</p><dl>` +
+      cat.subs.map(s => `<dt>${esc(s.title)}</dt><dd>${s.skills.map(k => `<code>${esc(k.id)}</code>`).join(", ")}</dd>`).join("") + `</dl>`;
+  }
+  const start = DATA.findIndex(c => c.id === "finance");
+  select(start >= 0 ? start : 0);
+})();
+
+document.querySelectorAll(".copy").forEach(btn => btn.addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(btn.dataset.copy); btn.textContent = "Copied"; btn.classList.add("done"); }
+  catch { btn.textContent = "Select and copy"; }
+  setTimeout(() => { btn.textContent = "Copy"; btn.classList.remove("done"); }, 1800);
+}));
+</script>
+</body>
+</html>

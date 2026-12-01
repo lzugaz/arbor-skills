@@ -1,5 +1,9 @@
 # Arbor
 
+![Arbor: a tree of expert skills for Claude](docs/banner.png)
+
+**[Homepage](https://lzugaz.github.io/arbor-skills/)** · **[Install](#install-claude-code)** · **[Credits](#credits)**
+
 **Tested skills for Claude, organized as a tree.** Install one skill, and Claude finds the right expert skill for each task in finance, design and coding, loading only what it needs.
 
 ```
@@ -65,6 +69,7 @@ Other options: `--project` installs into `./.claude/skills`; `--uninstall` remov
 ```bash
 python3 scripts/build_index.py   # regenerate the tree indexes
 python3 scripts/validate.py      # structure, naming, evals, up-to-date indexes
+python3 scripts/build_site.py    # refresh the homepage tree (docs/index.html)
 ```
 
 ## Verification
