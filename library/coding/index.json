@@ -1,0 +1,18 @@
+{
+  "title": "Coding",
+  "children_kind": "subcategories",
+  "children": [
+    {
+      "id": "debugging",
+      "description": "Finding the root cause of bugs and failures."
+    },
+    {
+      "id": "review",
+      "description": "Reviewing pull requests and diffs for bugs, risk and clarity."
+    },
+    {
+      "id": "testing",
+      "description": "Writing and improving automated tests."
+    }
+  ]
+}

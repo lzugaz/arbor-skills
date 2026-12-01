@@ -1,0 +1,16 @@
+{
+  "title": "Valuation",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "comps",
+      "description": "Run a comparable companies (trading comps) analysis — choose a defensible peer set, compute EV/Revenue, EV/EBITDA and P/E on consistent periods, and turn the multiples into an implied valuation range. Use when the user asks how a company is valued relative to peers or wants a relative valuation.",
+      "status": "unverified"
+    },
+    {
+      "id": "dcf-model",
+      "description": "Build or review a discounted cash flow (DCF) valuation — free cash flow forecast, WACC, terminal value, equity bridge and sensitivity table — with every assumption explicit. Use when the user wants an intrinsic value, a price target sanity check, or asks to check someone else's DCF.",
+      "status": "unverified"
+    }
+  ]
+}

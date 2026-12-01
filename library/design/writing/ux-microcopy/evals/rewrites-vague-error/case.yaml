@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: rewrites-vague-error
+expected_outcome: |
+  Rewrites the error to say what happened and how to fix it, the dialog to state consequences with action-named buttons, and a forward-pointing empty state.

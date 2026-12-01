@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: flags-competing-actions
+expected_outcome: |
+  Identifies that the primary action is not distinguished, small low-emphasis summary text, distracting nav, color-only errors, with severity-ranked specific fixes.

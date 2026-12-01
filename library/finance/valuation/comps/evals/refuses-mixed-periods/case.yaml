@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: refuses-mixed-periods
+expected_outcome: |
+  Notices Peer B is NTM while others are LTM and Peer D is distorted, uses median or IQR, and produces an implied per-share range with the EV-to-equity bridge.

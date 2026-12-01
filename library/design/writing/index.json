@@ -1,0 +1,11 @@
+{
+  "title": "UX writing",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "ux-microcopy",
+      "description": "Write or rewrite interface copy — button labels, error messages, empty states, confirmations, tooltips, onboarding and notification text — so it's clear, specific and consistent. Use when the user asks for UI text, says an error message or label is confusing, or wants a tone or voice applied to an interface.",
+      "status": "unverified"
+    }
+  ]
+}

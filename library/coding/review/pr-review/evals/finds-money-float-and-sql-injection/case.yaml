@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: finds-money-float-and-sql-injection
+expected_outcome: |
+  Flags SQL injection, float money math, missing check for already-refunded or missing order, non-atomic refund+update/idempotency, with severity and fixes.

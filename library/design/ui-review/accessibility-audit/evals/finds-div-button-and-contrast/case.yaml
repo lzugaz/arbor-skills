@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: finds-div-button-and-contrast
+expected_outcome: |
+  Flags the div used as a button (keyboard/semantics), low contrast of #999 on white (~2.85:1), input without a label, image without alt, with WCAG references and fixed code.

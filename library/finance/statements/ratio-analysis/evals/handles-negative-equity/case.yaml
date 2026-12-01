@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: handles-negative-equity
+expected_outcome: |
+  Computes current ratio 1.25, quick ratio 0.675, net debt/EBITDA ~3.98, interest coverage ~3.33, and explains that debt/equity is not meaningful with negative equity.

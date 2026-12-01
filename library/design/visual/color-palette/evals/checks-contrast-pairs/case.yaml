@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: checks-contrast-pairs
+expected_outcome: |
+  Produces role-based scales, neutral grays, semantic colors, light/dark tokens as CSS variables, and lists computed contrast ratios for text pairings.

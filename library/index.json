@@ -1,0 +1,18 @@
+{
+  "title": "Arbor",
+  "children_kind": "categories",
+  "children": [
+    {
+      "id": "coding",
+      "description": "Software engineering: code review, testing, and debugging."
+    },
+    {
+      "id": "design",
+      "description": "Interface and visual design: critiques, accessibility, color, and UX writing."
+    },
+    {
+      "id": "finance",
+      "description": "Financial statements, valuation, and financial data work."
+    }
+  ]
+}

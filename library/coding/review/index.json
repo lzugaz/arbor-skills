@@ -1,0 +1,11 @@
+{
+  "title": "Code review",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "pr-review",
+      "description": "Review a pull request, diff or code change like a careful senior engineer — correctness bugs, edge cases, security, concurrency, error handling, tests and maintainability — with findings ranked by severity and concrete fixes. Use when the user asks to review code, a PR, a diff, a commit, or \"is this change safe to merge\".",
+      "status": "unverified"
+    }
+  ]
+}

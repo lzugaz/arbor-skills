@@ -1,0 +1,16 @@
+{
+  "title": "Financial data",
+  "children_kind": "skills",
+  "children": [
+    {
+      "id": "reconciliation",
+      "description": "Reconcile two financial datasets (positions, trades, cash, ledger vs bank, system A vs system B) — match records, quantify breaks, classify their causes and produce a break report. Use when the user has two sources that should agree but don't, or asks to build a recon process or script.",
+      "status": "unverified"
+    },
+    {
+      "id": "security-identifiers",
+      "description": "Validate, convert and map security identifiers (CUSIP, ISIN, SEDOL, tickers, FIGI) and write correct code or SQL for joining financial datasets on them. Use when the user has identifier columns that don't match, needs check-digit validation, CUSIP↔ISIN conversion, or is building a security master or data pipeline keyed on identifiers.",
+      "status": "unverified"
+    }
+  ]
+}

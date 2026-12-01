@@ -1,0 +1,18 @@
+{
+  "title": "Design",
+  "children_kind": "subcategories",
+  "children": [
+    {
+      "id": "ui-review",
+      "description": "Critiquing screens and auditing accessibility."
+    },
+    {
+      "id": "visual",
+      "description": "Color palettes, contrast, typography choices."
+    },
+    {
+      "id": "writing",
+      "description": "Button labels, error messages, empty states and other interface copy."
+    }
+  ]
+}

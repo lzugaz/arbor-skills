@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: flags-cash-gap
+expected_outcome: |
+  Summarizes growth and flags that operating cash flow fell sharply while net income rose, driven by receivables, plus the 2026 maturity exceeding cash.

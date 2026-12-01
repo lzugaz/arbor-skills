@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: investigates-before-fixing
+expected_outcome: |
+  Reasons about date generation producing an invalid date (adding days/month arithmetic), proposes a reproduction by setting the date to the 1st, identifies likely root cause, fix and regression test.

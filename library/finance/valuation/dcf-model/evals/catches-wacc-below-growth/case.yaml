@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: catches-wacc-below-growth
+expected_outcome: |
+  Explains the Gordon growth formula breaks when growth >= WACC, recommends realistic inputs, recomputes terminal value with stated assumptions, and shows sensitivity.

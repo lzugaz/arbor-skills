@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: classifies-breaks
+expected_outcome: |
+  Matches AAPL; flags MSFT quantity break of 50; GOOGL missing at custodian; NVDA missing on our side; TSLA as a sign/convention issue rather than a real break.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: covers-edges-and-errors
+expected_outcome: |
+  Writes pytest tests covering even split, remainder distribution, sum invariant, single person, zero total, and ValueError for zero/negative people; runs them.

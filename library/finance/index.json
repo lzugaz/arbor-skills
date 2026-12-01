@@ -1,0 +1,18 @@
+{
+  "title": "Finance",
+  "children_kind": "subcategories",
+  "children": [
+    {
+      "id": "data",
+      "description": "Engineering work on financial data: security identifiers (CUSIP, ISIN, ticker), reconciliation, data quality."
+    },
+    {
+      "id": "statements",
+      "description": "Reading and analyzing 10-Ks, 10-Qs, income statements, balance sheets, cash flows and ratios."
+    },
+    {
+      "id": "valuation",
+      "description": "Valuing companies: DCF models, comparable companies, multiples."
+    }
+  ]
+}
