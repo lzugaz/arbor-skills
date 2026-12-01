@@ -5,7 +5,8 @@
     {
       "id": "accessibility-audit",
       "description": "Audit a web page, component or UI code for accessibility against WCAG 2.2 AA — contrast, keyboard access, focus, semantics, labels, alt text, motion — and produce prioritized issues with code fixes. Use when the user asks about accessibility, a11y, WCAG, screen readers, contrast, or compliance of a…",
-      "status": "unverified"
+      "status": "verified",
+      "verification": "Passed 4/4 checks on its test case (single run, graded by the author)"
     },
     {
       "id": "accessibility-engineering",
@@ -16,7 +17,8 @@
     {
       "id": "ui-critique",
       "description": "Give a structured, prioritized critique of a screen, page, mockup or component — hierarchy, layout, clarity, consistency and usability — with specific fixes rather than taste-based opinions. Use when the user shares a screenshot, design, URL or UI code and asks for feedback, a review, or \"how can I…",
-      "status": "unverified"
+      "status": "verified",
+      "verification": "Passed 3/3 checks on its test case (single run, graded by the author)"
     },
     {
       "id": "web-design-guidelines",

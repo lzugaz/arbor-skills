@@ -16,7 +16,7 @@ Claude: Using Arbor → finance/valuation/dcf-model
 
 - **One install, many skills.** You install a single router skill instead of dozens.
 - **Small context.** Claude reads a few short lines at each level of the tree (category → subcategory → skill) instead of every skill's description on every prompt.
-- **Tested, not just listed.** Every skill ships with eval cases, and a skill is only marked `verified` after it beats plain Claude on them.
+- **Tested, not just listed.** The skills written for Arbor ship with eval cases, and a skill is only marked `verified` after it passes them. Skills vendored from other projects are curated and credited, and stay `unverified` until tested.
 
 ## How it works
 
@@ -74,10 +74,10 @@ python3 scripts/build_site.py    # refresh the homepage tree (docs/index.html)
 
 ## Verification
 
-A skill is `verified` when it wins against plain Claude on its eval cases (blind-judged, same model, same prompt). Results live in `verification.json` next to the skill:
+A skill is `verified` when it passes every check on its own eval cases. So far each case was run once and graded by the author; comparing against plain Claude is still to do. Results live in `verification.json` next to the skill:
 
 ```json
-{ "status": "verified", "summary": "won 4/4 cases vs baseline, 2026-12-03" }
+{ "status": "verified", "summary": "Passed 3/3 checks on its test case" }
 ```
 
 Run evals with Claude Code: `claude plugin eval . --allow-tools Write,Edit,Bash` from a skill's folder.

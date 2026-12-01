@@ -5,7 +5,8 @@
     {
       "id": "color-palette",
       "description": "Create or fix a UI color palette — brand, neutral and semantic colors with tint/shade scales, light and dark mode, and verified WCAG contrast pairs — delivered as design tokens or CSS variables. Use when the user needs colors for an app, website or brand, or says their colors look off, clash, or…",
-      "status": "unverified"
+      "status": "verified",
+      "verification": "Passed 3/3 checks on its test case (single run, graded by the author)"
     }
   ]
 }

@@ -11,7 +11,8 @@
     {
       "id": "pr-review",
       "description": "Review a pull request, diff or code change like a careful senior engineer — correctness bugs, edge cases, security, concurrency, error handling, tests and maintainability — with findings ranked by severity and concrete fixes. Use when the user asks to review code, a PR, a diff, a commit, or \"is…",
-      "status": "unverified"
+      "status": "verified",
+      "verification": "Passed 4/4 checks on its test case (single run, graded by the author)"
     },
     {
       "id": "receiving-code-review",

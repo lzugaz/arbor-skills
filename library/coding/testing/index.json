@@ -17,7 +17,8 @@
     {
       "id": "test-writer",
       "description": "Write meaningful automated tests for existing code — unit and integration tests that cover behavior, edge cases and failure paths in the project's own framework and style — and run them. Use when the user asks for tests, better coverage, regression tests for a bug, or \"how do I test this\".",
-      "status": "unverified"
+      "status": "verified",
+      "verification": "Passed 4/4 checks on its test case (single run, graded by the author)"
     }
   ]
 }

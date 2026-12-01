@@ -11,7 +11,8 @@
     {
       "id": "systematic-debug",
       "description": "Find the root cause of a bug, crash, flaky test or wrong output by reproducing it, forming and testing hypotheses, and narrowing down — instead of guessing at fixes. Use when the user reports an error, a stack trace, unexpected behavior, \"it works locally but not in prod\", or a test that fails…",
-      "status": "unverified"
+      "status": "verified",
+      "verification": "Passed 3/3 checks on its test case (single run, graded by the author)"
     },
     {
       "id": "systematic-debugging",
